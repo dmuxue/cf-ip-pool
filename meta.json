@@ -1,17 +1,8 @@
 {
-  "updated_utc": "2026-12-24T21:11:14Z",
+  "updated_utc": "2026-12-25T02:17:58Z",
   "sources_total": 85,
-  "sources_ok": 83,
-  "sources_failed": [
-    {
-      "url": "https://addressesapi.090227.xyz/CloudFlareYes",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
-      "error": "HTTP Error 404: Not Found"
-    }
-  ],
-  "unique_candidates": 1546,
-  "verified_alive": 1346
+  "sources_ok": 85,
+  "sources_failed": [],
+  "unique_candidates": 1550,
+  "verified_alive": 1343
 }
