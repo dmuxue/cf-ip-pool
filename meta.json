@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T18:32:59Z",
+  "updated_utc": "2026-12-25T23:47:58Z",
   "sources_total": 85,
   "sources_ok": 81,
   "sources_failed": [
@@ -20,6 +20,6 @@
       "error": "HTTP Error 404: Not Found"
     }
   ],
-  "unique_candidates": 1518,
-  "verified_alive": 1280
+  "unique_candidates": 1505,
+  "verified_alive": 1294
 }
