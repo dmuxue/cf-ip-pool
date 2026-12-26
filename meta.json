@@ -1,17 +1,25 @@
 {
-  "updated_utc": "2026-12-26T05:16:41Z",
+  "updated_utc": "2026-12-26T12:42:32Z",
   "sources_total": 85,
-  "sources_ok": 83,
+  "sources_ok": 81,
   "sources_failed": [
     {
-      "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_yidong.txt",
+      "url": "https://addressesapi.090227.xyz/CloudFlareYes",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_dianxin.txt",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_yidong.txt",
+      "error": "HTTP Error 404: Not Found"
     }
   ],
-  "unique_candidates": 1526,
-  "verified_alive": 1299
+  "unique_candidates": 1523,
+  "verified_alive": 1296
 }
