@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T00:36:06Z",
+  "updated_utc": "2026-12-29T09:18:07Z",
   "sources_total": 85,
   "sources_ok": 82,
   "sources_failed": [
@@ -8,14 +8,14 @@
       "error": "HTTP Error 500: Internal Server Error"
     },
     {
-      "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_dianxin.txt",
+      "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_yidong.txt",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_yidong.txt",
+      "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_dianxin.txt",
       "error": "HTTP Error 404: Not Found"
     }
   ],
-  "unique_candidates": 1533,
-  "verified_alive": 1310
+  "unique_candidates": 1534,
+  "verified_alive": 1299
 }
