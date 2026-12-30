@@ -1,8 +1,12 @@
 {
-  "updated_utc": "2026-12-30T05:41:47Z",
+  "updated_utc": "2026-12-30T13:55:07Z",
   "sources_total": 85,
   "sources_ok": 82,
   "sources_failed": [
+    {
+      "url": "https://addressesapi.090227.xyz/CloudFlareYes",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
     {
       "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_dianxin.txt",
       "error": "HTTP Error 404: Not Found"
@@ -10,12 +14,8 @@
     {
       "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_yidong.txt",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "url": "https://addressesapi.090227.xyz/CloudFlareYes",
-      "error": "HTTP Error 500: Internal Server Error"
     }
   ],
-  "unique_candidates": 1573,
-  "verified_alive": 1359
+  "unique_candidates": 1544,
+  "verified_alive": 1332
 }
