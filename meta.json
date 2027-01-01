@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2027-01-01T02:32:51Z",
+  "updated_utc": "2027-01-01T12:23:29Z",
   "sources_total": 85,
-  "sources_ok": 82,
+  "sources_ok": 81,
   "sources_failed": [
     {
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
@@ -14,8 +14,12 @@
     {
       "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_yidong.txt",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.soso.sryze.cc/AutoSubFBot.txt",
+      "error": "HTTP Error 502: Bad Gateway"
     }
   ],
-  "unique_candidates": 1499,
-  "verified_alive": 1269
+  "unique_candidates": 1461,
+  "verified_alive": 1236
 }
