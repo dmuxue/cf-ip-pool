@@ -1,11 +1,15 @@
 {
-  "updated_utc": "2027-01-02T11:13:09Z",
+  "updated_utc": "2027-01-02T18:02:18Z",
   "sources_total": 85,
-  "sources_ok": 81,
+  "sources_ok": 80,
   "sources_failed": [
     {
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/meishero/cf-bestip/refs/heads/main/best_ip_yidong.txt",
@@ -20,6 +24,6 @@
       "error": "HTTP Error 502: Bad Gateway"
     }
   ],
-  "unique_candidates": 1488,
-  "verified_alive": 1251
+  "unique_candidates": 1493,
+  "verified_alive": 1275
 }
